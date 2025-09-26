@@ -1,0 +1,113 @@
+/* Full page center */
+.register-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a8edea, #fed6e3); /* pastel teal → pink */
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+/* Card */
+.register-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 2.5rem;
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  color: #333;
+  text-align: center;
+  animation: fadeInUp 0.6s ease;
+  transition: transform 0.3s ease;
+}
+.register-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Title */
+.register-card h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.8rem;
+  background: linear-gradient(90deg, #6a82fb, #fc5c7d); /* soft purple → coral */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Form layout */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* Input fields */
+.form-group input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 0.8rem;
+  font-size: 1rem;
+  background: #fff;
+  color: #333;
+  outline: none;
+  transition: all 0.3s ease;
+}
+.form-group input::placeholder {
+  color: #999;
+}
+.form-group input:focus {
+  border-color: #6a82fb;
+  box-shadow: 0 0 0 3px rgba(106,130,251,0.25);
+}
+
+/* Error message */
+.error {
+  background: rgba(255, 0, 0, 0.1);
+  color: #d9534f;
+  padding: 0.7rem;
+  border-radius: 0.6rem;
+  font-size: 0.9rem;
+}
+
+/* Button */
+.register-card button {
+  margin-top: 0.5rem;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 0.8rem;
+  background: linear-gradient(90deg, #6a82fb, #fc5c7d); /* pastel purple → coral */
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.register-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* Login link */
+.login-link {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  color: #555;
+}
+.login-link a {
+  color: #6a82fb;
+  font-weight: 600;
+  text-decoration: none;
+}
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(25px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

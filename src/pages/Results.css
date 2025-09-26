@@ -1,0 +1,74 @@
+/* Container */
+.results-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fdfdfc; /* pastel background */
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Loading or message */
+.loading, .no-attempts {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 1.1rem;
+  color: #888;
+}
+
+/* Title */
+.results-title {
+  color: #6c63ff;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+/* List */
+.results-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* List item / card */
+.results-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f9fc; /* pastel card background */
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.results-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Exam info */
+.exam-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.exam-title {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+}
+
+.exam-date {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Score */
+.exam-score {
+  font-weight: 600;
+  color: #2d6a4f; /* pastel green */
+  font-size: 1rem;
+}

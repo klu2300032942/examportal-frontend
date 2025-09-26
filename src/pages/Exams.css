@@ -1,0 +1,81 @@
+/* Container */
+.exams-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fdf6f0; /* soft pastel background */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title */
+.exams-title {
+  text-align: center;
+  color: #6c63ff; /* pastel purple */
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  margin-top: 50px;
+  color: #888;
+  font-size: 1.2rem;
+}
+
+/* Exam list */
+.exams-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.exam-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff1f3; /* pastel pink for items */
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.exam-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Exam info */
+.exam-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.exam-title {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.exam-duration {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+/* Start button */
+.exam-start-btn {
+  text-decoration: none;
+  background: #a3f7bf; /* pastel green */
+  color: #2d6a4f;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.exam-start-btn:hover {
+  background: #70d6a5;
+}
